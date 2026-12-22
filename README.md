@@ -13,7 +13,7 @@
   <a href="https://github.com/runapi-ai/midjourney-mcp"><img src="https://img.shields.io/badge/GitHub-runapi--ai%2Fmidjourney--mcp-24292f?style=flat-square" alt="GitHub repository"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square" alt="Apache-2.0 license"></a>
   <img src="https://img.shields.io/badge/Type-MCP_Server-blue?style=flat-square" alt="MCP Server">
-  <img src="https://img.shields.io/badge/Models-3-16a34a?style=flat-square" alt="3 models">
+  <img src="https://img.shields.io/badge/Models-4-16a34a?style=flat-square" alt="4 models">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 ## Why This Package?
 
 `@runapi.ai/midjourney-mcp` is a focused Model Context Protocol server for the **Midjourney** model line on RunAPI.
-It gives MCP-compatible assistants direct access to 7 endpoints and 3 model variants without loading the full RunAPI catalog.
+It gives MCP-compatible assistants direct access to 7 endpoints and 4 model variants without loading the full RunAPI catalog.
 
 Use this per-model server when an agent should stay scoped to Midjourney. Use [`@runapi.ai/mcp`](https://github.com/runapi-ai/mcp) when one assistant should discover every RunAPI model line.
 
@@ -88,7 +88,7 @@ Ready-made examples are in [`examples/`](examples/) for Claude, Cursor, Windsurf
 
 ## Models
 
-Midjourney covers 3 model variants across 7 endpoints. Each tool accepts the models listed for it:
+Midjourney covers 4 model variants across 7 endpoints. Each tool accepts the models listed for it:
 
 | Tool | Models |
 |---|---|
@@ -98,7 +98,7 @@ Midjourney covers 3 model variants across 7 endpoints. Each tool accepts the mod
 | `image_to_prompt` | _no model parameter_ |
 | `image_to_video` | `midjourney-image-to-video` |
 | `shorten_prompt` | _no model parameter_ |
-| `text_to_image` | `midjourney-v8.1` |
+| `text_to_image` | `midjourney-v8.1`, `midjourney-v8.2` |
 
 Model availability can change between releases. Use `check_pricing` or the [Midjourney model page](https://runapi.ai/models/midjourney) for the current catalog view.
 

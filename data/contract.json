@@ -2,7 +2,8 @@
   "catalog_models": [
     "midjourney-edit-image",
     "midjourney-image-to-video",
-    "midjourney-v8.1"
+    "midjourney-v8.1",
+    "midjourney-v8.2"
   ],
   "actions": {
     "midjourney/edit-image": {
@@ -146,10 +147,31 @@
       "endpoint": "text_to_image",
       "task_type": "asynchronous",
       "models": [
-        "midjourney-v8.1"
+        "midjourney-v8.1",
+        "midjourney-v8.2"
       ],
       "fields_by_model": {
         "midjourney-v8.1": {
+          "model": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string",
+            "required": true
+          },
+          "enable_prompt_translation": {
+            "type": "boolean",
+            "default": false
+          },
+          "include_split_images": {
+            "type": "boolean",
+            "default": false
+          },
+          "callback_url": {
+            "type": "string"
+          }
+        },
+        "midjourney-v8.2": {
           "model": {
             "type": "string"
           },
